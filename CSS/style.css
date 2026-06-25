@@ -419,7 +419,7 @@ main {
 
 .certificate {
   max-width: 1450px;
-  margin: 150px auto;
+  margin: 130px auto;
   padding: 0 20px;
 }
 
@@ -696,7 +696,7 @@ main {
 /* CONTACT */
 .contact {
   max-width: 1400px;
-  margin: 100px auto;
+  margin: auto;
   padding: 0 20px;
   font-family: sans-serif;
 }
@@ -708,6 +708,7 @@ main {
   letter-spacing: 2px;
   font-weight: var(--fw-bold);
   margin-bottom: 50px;
+  margin-top: -30px;
   text-align: center;
 }
 
@@ -980,9 +981,15 @@ main {
     flex-direction: column;
     text-align: center;
     margin-top: 0;
-    padding-top: 50px;
-    padding-bottom: 70px;
     gap: 60px;
+  }
+
+  .home {
+    padding-top: 30px;
+  }
+
+  .about {
+    padding-top: 110px;
   }
 
   .home-left {
