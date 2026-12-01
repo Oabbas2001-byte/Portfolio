@@ -512,7 +512,7 @@ main {
   border: 1px solid var(--primary);
   border-radius: 10px;
   color: var(--primary);
-  background: none;
+  background: transparent;
   text-decoration: none;
   transition: 0.3s;
   align-items: center; /*I Like it this way*/
