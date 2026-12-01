@@ -85,10 +85,7 @@
 
       <section id="about" class="about">
         <div class="about-left">
-          <img
-            src="assets/AboutImage.jpeg"
-            alt="About-image"
-          />
+          <img src="assets/AboutImage.jpeg" alt="About-image" />
         </div>
         <div class="about-right">
           <h1>About Me</h1>
@@ -172,9 +169,7 @@
         <div class="cert-grid">
           <div
             class="cert-card"
-            style="
-              --cert-img: url(&quot;../assets/Responsive.png&quot;);
-            "
+            style="--cert-img: url(&quot;../assets/Responsive.png&quot;)"
           >
             <!--add a specific image to the JavaScript card and others, you apply the exact same style="--cert-img: url('...');" logic directly into the HTML of that-->
             <h3>Responsive Web Design</h3>
@@ -185,6 +180,19 @@
               target="_blank"
               >View Certificate</a
             >
+          </div>
+
+          <div class="cert-card" style="--cert-img: url(&quot;../assets/engage-cert.png&quot;)">
+            <h3>Engage Certificate</h3>
+            <p class="issuer">EMPHNET</p>
+            <p class="date">Eastern Mediterranean Public Health Network</p>
+            <button
+              type="button"
+              class="cert-btn"
+              onclick="openCertModal('./assets/engage-cert.png', './assets/engage-cert.pdf')"
+            >
+              View Certificate
+            </button>
           </div>
 
           <div class="cert-card">
@@ -575,6 +583,15 @@
         </a>
       </div>
     </footer>
+    <div id="certModal" class="cert-modal" onclick="closeCertModal(event)">
+      <div class="cert-modal-content">
+        <span class="cert-close" onclick="closeCertModal(event)">&times;</span>
+        <img id="certModalImg" src="" alt="Certificate Preview" />
+        <a id="certDownloadBtn" href="#" target="_blank" class="cert-btn" download="./assets/engage-cert.pdf">
+          Open PDF / Download
+        </a>
+      </div>
+    </div>
     <script src="JS/script.js"></script>
   </body>
 </html>

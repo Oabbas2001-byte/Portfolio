@@ -35,3 +35,18 @@ hiddenElements.forEach((el) => {
   el.classList.add('hidden'); 
   observer.observe(el);
 });
+
+function openCertModal(imgSrc, pdfSrc) {
+  document.getElementById("certModalImg").src = imgSrc;
+  document.getElementById("certDownloadBtn").href = pdfSrc;
+  document.getElementById("certModal").style.display = "flex";
+}
+
+function closeCertModal(event) {
+  if (
+    event.target.id === "certModal" ||
+    event.target.classList.contains("cert-close")
+  ) {
+    document.getElementById("certModal").style.display = "none";
+  }
+}
